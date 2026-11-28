@@ -1,0 +1,8 @@
+[Unit]
+Description=Select Tuned profile based on AC/battery status
+After=tuned.service
+Wants=tuned.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/auto-power-profile.sh

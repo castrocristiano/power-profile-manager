@@ -1,0 +1,2 @@
+# Trigger profile switch when the charger is plugged/unplugged
+SUBSYSTEM=="power_supply", KERNEL=="ACAD", ACTION=="change", RUN+="/usr/bin/systemctl start --no-block battery-watcher.service"

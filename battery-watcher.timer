@@ -1,0 +1,10 @@
+[Unit]
+Description=Check battery level every 2 minutes while on battery
+
+[Timer]
+OnBootSec=30s
+OnUnitActiveSec=2min
+Unit=battery-watcher.service
+
+[Install]
+WantedBy=timers.target
